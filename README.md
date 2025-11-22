@@ -180,7 +180,7 @@ Expo démarre un serveur de développement et ouvre l'application dans le naviga
 - **Expo CLI** pour le bootstrap et le lancement du projet.
 - **TypeScript** pour la sécurité de typage et la modélisation métier.
 - **React Native / React Native Web** pour le rendu UI unifié.
-- **IDE / éditeur** : projet pensé pour être utilisé dans VS Code (ou équivalent) avec support TS.
+- **IDE / éditeur** : projet pensé pour être réalisé avec Windsurf et BMad.
 
 
 ---
@@ -365,4 +365,4 @@ Expo will start a development server and open the app in the browser
 - **Expo CLI** for bootstrapping and running the project.
 - **TypeScript** for type-safety and business modelling.
 - **React Native / React Native Web** for unified UI rendering.
-- **IDE / editor**: the project is intended to be used in VS Code (or similar) with TS support.
+- **IDE / editor**: the project is intended to be used in Windsurf and BMad.
